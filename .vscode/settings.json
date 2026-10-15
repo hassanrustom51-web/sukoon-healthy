@@ -1,0 +1,8 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "cSpell.words": [
+        "Mintal",
+        "إنشاء"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
